@@ -1,0 +1,39 @@
+<?
+$aMenuLinks = Array(
+  Array(
+		"Главная",
+		"/",
+		Array(),
+		Array(),
+		""
+	),
+	Array(
+		"О компании",
+		"#",
+		Array(),
+		Array(),
+		""
+	),
+	Array(
+		"Услуги и цены",
+		"/uslugi-i-tseny/",
+		Array(),
+		Array(),
+		""
+	),
+	Array(
+		"Фотогалерея",
+		"#",
+		Array(),
+		Array(),
+		""
+	),
+	Array(
+		"Контакты",
+		"#",
+		Array(),
+		Array(),
+		""
+	)
+);
+?>

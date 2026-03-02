@@ -1,0 +1,7 @@
+User-agent: *
+Disallow: /bitrix/
+Disallow: /local/
+Disallow: /upload/
+
+Host: adreamw8.beget.tech
+Sitemap: http://adreamw8.beget.tech/sitemap.xml
